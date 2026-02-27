@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Premium Music Player</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="background"></div>
+
+<div class="player-wrapper">
+
+  <div class="card preview" id="prevCard">
+    <img id="prevImg">
+    <h2 id="prevTitle"></h2>
+    <h3 id="prevArtist"></h3>
+  </div>
+
+  <div class="card active">
+    <img id="mainImg">
+    <h2 id="mainTitle"></h2>
+    <h3 id="mainArtist"></h3>
+
+    <audio id="audio" autoplay></audio>
+
+    <div class="controls">
+      <button id="prevBtn">&#10094;</button>
+      <button id="playBtn">&#9654;</button>
+      <button id="nextBtn">&#10095;</button>
+    </div>
+
+    <input type="range" id="progress" min="0" max="100" value="0">
+    <input type="range" id="volume" min="0" max="1" step="0.01" value="0.5">
+  </div>
+
+  <div class="card preview" id="nextCard">
+    <img id="nextImg">
+    <h2 id="nextTitle"></h2>
+    <h3 id="nextArtist"></h3>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
